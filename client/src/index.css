@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+        body {
+                @apply bg-gray-900 text-gray-100;
+        }
+}
+
+@layer components {
+        .cards-layout {
+                @apply md:grid lg:grid-cols-3 md:grid-cols-3 flex flex-col md:gap-2;
+        }
+
+        .comp-base-layout {
+                @apply col-span-12 md:col-start-2 md:col-span-10;
+        }
+}
+
+@layer utilities {
+        .primary-text-clr {
+                @apply text-gray-100;
+        }
+
+        .muted-text-clr {
+                @apply text-gray-400;
+        }
+
+        .btn {
+                @apply cursor-pointer;
+        }
+
+        .edit-btn {
+                @apply text-blue-400 hover:text-blue-300;
+        }
+
+        .del-btn {
+                @apply text-red-400 hover:text-red-300;
+        }
+
+        .layout-btn {
+                @apply text-gray-100 px-4 py-1.5 rounded-lg text-lg cursor-pointer;
+        }
+}
+
+@layer components {
+        .pagingBtns {
+                @apply w-8 h-8 flex items-center justify-center rounded text-gray-300 hover:text-white hover:bg-gray-700 transition-colors duration-200 cursor-pointer;
+        }
+}

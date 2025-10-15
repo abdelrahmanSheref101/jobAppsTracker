@@ -1,0 +1,734 @@
+{
+  "apps3": [
+    {
+      "id": "1",
+      "company": "Amazon",
+      "position": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "status": "On-site Interview",
+      "appliedDate": "2025-06-30",
+      "notes": "Interview loop scheduled",
+      "history": [
+        {
+          "date": "2025-06-30",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-07-10", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-07-20",
+          "status": "On-site Interview",
+          "note": "Scheduled for Sept 25"
+        }
+      ]
+    },
+
+    {
+      "id": "2",
+      "company": "Amazon",
+      "position": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "status": "On-site Interview",
+      "appliedDate": "2025-06-30",
+      "notes": "Interview loop scheduled",
+      "history": [
+        {
+          "date": "2025-06-30",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-07-10", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-07-20",
+          "status": "On-site Interview",
+          "note": "Scheduled for Sept 25"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "company": "Amazon",
+      "position": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "status": "On-site Interview",
+      "appliedDate": "2025-06-30",
+      "notes": "Interview loop scheduled",
+      "history": [
+        {
+          "date": "2025-06-30",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-07-10", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-07-20",
+          "status": "On-site Interview",
+          "note": "Scheduled for Sept 25"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "company": "Amazon",
+      "position": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "status": "On-site Interview",
+      "appliedDate": "2025-06-30",
+      "notes": "Interview loop scheduled",
+      "history": [
+        {
+          "date": "2025-06-30",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-07-10", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-07-20",
+          "status": "On-site Interview",
+          "note": "Scheduled for Sept 25"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "company": "Amazon",
+      "position": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "status": "On-site Interview",
+      "appliedDate": "2025-06-30",
+      "notes": "Interview loop scheduled",
+      "history": [
+        {
+          "date": "2025-06-30",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-07-10", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-07-20",
+          "status": "On-site Interview",
+          "note": "Scheduled for Sept 25"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "company": "Amazon",
+      "position": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "status": "On-site Interview",
+      "appliedDate": "2025-06-30",
+      "notes": "Interview loop scheduled",
+      "history": [
+        {
+          "date": "2025-06-30",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-07-10", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-07-20",
+          "status": "On-site Interview",
+          "note": "Scheduled for Sept 25"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "company": "Amazon",
+      "position": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "status": "On-site Interview",
+      "appliedDate": "2025-06-30",
+      "notes": "Interview loop scheduled",
+      "history": [
+        {
+          "date": "2025-06-30",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-07-10", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-07-20",
+          "status": "On-site Interview",
+          "note": "Scheduled for Sept 25"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "company": "Amazon",
+      "position": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "status": "On-site Interview",
+      "appliedDate": "2025-06-30",
+      "notes": "Interview loop scheduled",
+      "history": [
+        {
+          "date": "2025-06-30",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-07-10", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-07-20",
+          "status": "On-site Interview",
+          "note": "Scheduled for Sept 25"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "company": "Amazon",
+      "position": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "status": "On-site Interview",
+      "appliedDate": "2025-06-30",
+      "notes": "Interview loop scheduled",
+      "history": [
+        {
+          "date": "2025-06-30",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-07-10", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-07-20",
+          "status": "On-site Interview",
+          "note": "Scheduled for Sept 25"
+        }
+      ]
+    }
+  ],
+
+  "apps2": [
+    {
+      "id": "1",
+      "company": "Microsoft",
+      "position": "Frontend Developer",
+      "location": "Dublin, Ireland",
+      "status": "Phone Screen",
+      "appliedDate": "2025-07-15",
+      "notes": "Recruiter reached out on LinkedIn",
+      "history": [
+        {
+          "date": "2025-07-15",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-07-25",
+          "status": "Phone Screen",
+          "note": "Scheduled for 2025-09-18"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "company": "Microsoft",
+      "position": "Frontend Developer",
+      "location": "Dublin, Ireland",
+      "status": "Phone Screen",
+      "appliedDate": "2025-07-15",
+      "notes": "Recruiter reached out on LinkedIn",
+      "history": [
+        {
+          "date": "2025-07-15",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-07-25",
+          "status": "Phone Screen",
+          "note": "Scheduled for 2025-09-18"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "company": "Microsoft",
+      "position": "Frontend Developer",
+      "location": "Dublin, Ireland",
+      "status": "Phone Screen",
+      "appliedDate": "2025-07-15",
+      "notes": "Recruiter reached out on LinkedIn",
+      "history": [
+        {
+          "date": "2025-07-15",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-07-25",
+          "status": "Phone Screen",
+          "note": "Scheduled for 2025-09-18"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "company": "Microsoft",
+      "position": "Frontend Developer",
+      "location": "Dublin, Ireland",
+      "status": "Phone Screen",
+      "appliedDate": "2025-07-15",
+      "notes": "Recruiter reached out on LinkedIn",
+      "history": [
+        {
+          "date": "2025-07-15",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-07-25",
+          "status": "Phone Screen",
+          "note": "Scheduled for 2025-09-18"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "company": "Microsoft",
+      "position": "Frontend Developer",
+      "location": "Dublin, Ireland",
+      "status": "Phone Screen",
+      "appliedDate": "2025-07-15",
+      "notes": "Recruiter reached out on LinkedIn",
+      "history": [
+        {
+          "date": "2025-07-15",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-07-25",
+          "status": "Phone Screen",
+          "note": "Scheduled for 2025-09-18"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "company": "Microsoft",
+      "position": "Frontend Developer",
+      "location": "Dublin, Ireland",
+      "status": "Phone Screen",
+      "appliedDate": "2025-07-15",
+      "notes": "Recruiter reached out on LinkedIn",
+      "history": [
+        {
+          "date": "2025-07-15",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-07-25",
+          "status": "Phone Screen",
+          "note": "Scheduled for 2025-09-18"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "company": "Microsoft",
+      "position": "Frontend Developer",
+      "location": "Dublin, Ireland",
+      "status": "Phone Screen",
+      "appliedDate": "2025-07-15",
+      "notes": "Recruiter reached out on LinkedIn",
+      "history": [
+        {
+          "date": "2025-07-15",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-07-25",
+          "status": "Phone Screen",
+          "note": "Scheduled for 2025-09-18"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "company": "Microsoft",
+      "position": "Frontend Developer",
+      "location": "Dublin, Ireland",
+      "status": "Phone Screen",
+      "appliedDate": "2025-07-15",
+      "notes": "Recruiter reached out on LinkedIn",
+      "history": [
+        {
+          "date": "2025-07-15",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-07-25",
+          "status": "Phone Screen",
+          "note": "Scheduled for 2025-09-18"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "company": "Microsoft",
+      "position": "Frontend Developer",
+      "location": "Dublin, Ireland",
+      "status": "Phone Screen",
+      "appliedDate": "2025-07-15",
+      "notes": "Recruiter reached out on LinkedIn",
+      "history": [
+        {
+          "date": "2025-07-15",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-07-25",
+          "status": "Phone Screen",
+          "note": "Scheduled for 2025-09-18"
+        }
+      ]
+    }
+  ],
+
+  "apps1": [
+    {
+      "id": "1",
+      "company": "Google",
+      "position": "Software Engineer Intern",
+      "location": "Remote",
+      "status": "Applied",
+      "appliedDate": "2025-08-20",
+      "notes": "Submitted via careers portal",
+      "history": [
+        {
+          "date": "2025-08-20",
+          "status": "Applied",
+          "note": "Application submitted"
+        }
+      ]
+    },
+
+    {
+      "id": "2",
+      "company": "Google",
+      "position": "Software Engineer Intern",
+      "location": "Remote",
+      "status": "Applied",
+      "appliedDate": "2025-08-20",
+      "notes": "Submitted via careers portal",
+      "history": [
+        {
+          "date": "2025-08-20",
+          "status": "Applied",
+          "note": "Application submitted"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "company": "Google",
+      "position": "Software Engineer Intern",
+      "location": "Remote",
+      "status": "Applied",
+      "appliedDate": "2025-08-20",
+      "notes": "Submitted via careers portal",
+      "history": [
+        {
+          "date": "2025-08-20",
+          "status": "Applied",
+          "note": "Application submitted"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "company": "Google",
+      "position": "Software Engineer Intern",
+      "location": "Remote",
+      "status": "Applied",
+      "appliedDate": "2025-08-20",
+      "notes": "Submitted via careers portal",
+      "history": [
+        {
+          "date": "2025-08-20",
+          "status": "Applied",
+          "note": "Application submitted"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "company": "Google",
+      "position": "Software Engineer Intern",
+      "location": "Remote",
+      "status": "Applied",
+      "appliedDate": "2025-08-20",
+      "notes": "Submitted via careers portal",
+      "history": [
+        {
+          "date": "2025-08-20",
+          "status": "Applied",
+          "note": "Application submitted"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "company": "Google",
+      "position": "Software Engineer Intern",
+      "location": "Remote",
+      "status": "Applied",
+      "appliedDate": "2025-08-20",
+      "notes": "Submitted via careers portal",
+      "history": [
+        {
+          "date": "2025-08-20",
+          "status": "Applied",
+          "note": "Application submitted"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "company": "Google",
+      "position": "Software Engineer Intern",
+      "location": "Remote",
+      "status": "Applied",
+      "appliedDate": "2025-08-20",
+      "notes": "Submitted via careers portal",
+      "history": [
+        {
+          "date": "2025-08-20",
+          "status": "Applied",
+          "note": "Application submitted"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "company": "Google",
+      "position": "Software Engineer Intern",
+      "location": "Remote",
+      "status": "Applied",
+      "appliedDate": "2025-08-20",
+      "notes": "Submitted via careers portal",
+      "history": [
+        {
+          "date": "2025-08-20",
+          "status": "Applied",
+          "note": "Application submitted"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "company": "Google",
+      "position": "Software Engineer Intern",
+      "location": "Remote",
+      "status": "Applied",
+      "appliedDate": "2025-08-20",
+      "notes": "Submitted via careers portal",
+      "history": [
+        {
+          "date": "2025-08-20",
+          "status": "Applied",
+          "note": "Application submitted"
+        }
+      ]
+    }
+  ],
+
+  "apps": [
+    {
+      "id": "1",
+      "company": "Google",
+      "position": "Software Engineer Intern",
+      "location": "Remote",
+      "status": "Applied",
+      "appliedDate": "2025-08-20",
+      "notes": "Submitted via careers portal",
+      "history": [
+        {
+          "date": "2025-08-20",
+          "status": "Applied",
+          "note": "Application submitted"
+        }
+      ]
+    },
+
+    {
+      "id": "2",
+      "company": "Microsoft",
+      "position": "Frontend Developer",
+      "location": "Dublin, Ireland",
+      "status": "Phone Screen",
+      "appliedDate": "2025-07-15",
+      "notes": "Recruiter reached out on LinkedIn",
+      "history": [
+        {
+          "date": "2025-07-15",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-07-25",
+          "status": "Phone Screen",
+          "note": "Scheduled for 2025-09-18"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "company": "Amazon",
+      "position": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "status": "On-site Interview",
+      "appliedDate": "2025-06-30",
+      "notes": "Interview loop scheduled",
+      "history": [
+        {
+          "date": "2025-06-30",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-07-10", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-07-20",
+          "status": "On-site Interview",
+          "note": "Scheduled for Sept 25"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "company": "Spotify",
+      "position": "Fullstack Developer",
+      "location": "Stockholm, Sweden",
+      "status": "Offer",
+      "appliedDate": "2025-05-12",
+      "notes": "Offer letter received",
+      "history": [
+        {
+          "date": "2025-05-12",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        { "date": "2025-05-22", "status": "Phone Screen", "note": "Completed" },
+        {
+          "date": "2025-06-05",
+          "status": "On-site Interview",
+          "note": "Completed"
+        },
+        { "date": "2025-06-20", "status": "Offer", "note": "Offer received" }
+      ]
+    },
+    {
+      "id": "5",
+      "company": "Airbnb",
+      "position": "UI/UX Designer",
+      "location": "San Francisco, CA",
+      "status": "Rejected",
+      "appliedDate": "2025-04-02",
+      "notes": "Got rejection email",
+      "history": [
+        {
+          "date": "2025-04-02",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-04-15",
+          "status": "Rejected",
+          "note": "Rejection email received"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "company": "Airbnb",
+      "position": "UI/UX Designer",
+      "location": "San Francisco, CA",
+      "status": "Rejected",
+      "appliedDate": "2025-04-02",
+      "notes": "Got rejection email",
+      "history": [
+        {
+          "date": "2025-04-02",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-04-15",
+          "status": "Rejected",
+          "note": "Rejection email received"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "company": "Airbnb",
+      "position": "UI/UX Designer",
+      "location": "San Francisco, CA",
+      "status": "Rejected",
+      "appliedDate": "2025-04-02",
+      "notes": "Got rejection email",
+      "history": [
+        {
+          "date": "2025-04-02",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-04-15",
+          "status": "Rejected",
+          "note": "Rejection email received"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "company": "Airbnb",
+      "position": "UI/UX Designer",
+      "location": "San Francisco, CA",
+      "status": "Rejected",
+      "appliedDate": "2025-04-02",
+      "notes": "Got rejection email",
+      "history": [
+        {
+          "date": "2025-04-02",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-04-15",
+          "status": "Rejected",
+          "note": "Rejection email received"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "company": "Airbnb",
+      "position": "UI/UX Designer",
+      "location": "San Francisco, CA",
+      "status": "Rejected",
+      "appliedDate": "2025-04-02",
+      "notes": "Got rejection email",
+      "history": [
+        {
+          "date": "2025-04-02",
+          "status": "Applied",
+          "note": "Application submitted"
+        },
+        {
+          "date": "2025-04-15",
+          "status": "Rejected",
+          "note": "Rejection email received"
+        }
+      ]
+    }
+  ]
+}
